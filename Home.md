@@ -1,1 +1,1 @@
-Welcome to the PHP-Prompt-OS wiki!
+このプロジェクトはるいるいくんの黒歴史です。
